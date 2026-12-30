@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "intelligent-firewall"
+version = "0.1.0"
+description = "Hybrid (rule-based + ML) firewall"
+requires-python = ">=3.10"
+dependencies = ["scapy>=2.5.0", "PyYAML>=6.0", "psutil>=5.9"]
+
+[project.scripts]
+ifw = "ifw.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

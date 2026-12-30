@@ -1,0 +1,29 @@
+# Public example for a localhost lab. Copy to config/config.yaml and
+# review the interface/protected networks for your own installation.
+mode: monitor
+dry_run: true
+default_policy: allow
+interface: null
+log_file: logs/firewall.jsonl
+rules_file: config/rules.yaml
+
+# Generic private and loopback ranges; keep additional lab/gateway
+# protections configured locally. No personal IPs or adapter identifiers.
+never_block:
+  - 127.0.0.0/8
+  - 10.0.0.0/8
+  - 172.16.0.0/12
+  - 192.168.0.0/16
+  - ::1/128
+  - fc00::/7
+  - fe80::/10
+
+ml:
+  threshold: 0.8
+  window: 5.0
+  min_packets: 3
+  slow_window: 600.0
+  slow_ports: 8
+  block_seconds: 600
+  cooldown: 30.0
+  # Stateful rate settings use the detector's defaults.

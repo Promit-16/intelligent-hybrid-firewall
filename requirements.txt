@@ -1,0 +1,16 @@
+# Core packet capture and firewall
+scapy>=2.5.0
+PyYAML>=6.0
+psutil>=5.9
+
+# Machine learning
+scikit-learn>=1.4
+numpy>=1.26
+joblib>=1.3
+
+# Local dashboard API
+fastapi
+uvicorn
+
+# Development and test tools
+pytest>=8.0

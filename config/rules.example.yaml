@@ -1,0 +1,47 @@
+# Lower priority number = first evaluated; first match wins.
+# With the example monitor/dry-run config, block decisions are monitored.
+rules:
+  - name: allow-loopback
+    priority: 1
+    action: allow
+    src_ip: 127.0.0.0/8
+
+  - name: block-inbound-telnet
+    priority: 10
+    action: block
+    direction: in
+    protocol: tcp
+    dst_port: 23
+
+  - name: block-inbound-smb
+    priority: 11
+    action: block
+    direction: in
+    protocol: tcp
+    dst_port: [135, 139, 445]
+
+  - name: block-inbound-rdp
+    priority: 12
+    action: block
+    direction: in
+    protocol: tcp
+    dst_port: 3389
+
+  - name: log-inbound-ssh
+    priority: 20
+    action: log
+    direction: in
+    protocol: tcp
+    dst_port: 22
+
+  - name: allow-dns
+    priority: 50
+    action: allow
+    protocol: udp
+    dst_port: 53
+
+  - name: allow-web
+    priority: 51
+    action: allow
+    protocol: tcp
+    dst_port: [80, 443]

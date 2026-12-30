@@ -1,0 +1,66 @@
+# Python virtual environments and generated files
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+build/
+dist/
+.coverage
+htmlcov/
+
+# Frontend dependencies and build/cache output
+node_modules/
+.vite/
+coverage/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Credentials and personal/local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+/config/config.yaml
+/config/rules.yaml
+/config/backups/
+
+# Private runtime state: captures, local datasets, users, alerts and backups
+/logs/
+/data/
+/models/
+/reports/
+/backups/
+/ml_test.txt
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+*.jsonl
+*.pcap
+*.pcapng
+*.log
+*.bak
+*.backup
+*.joblib
+*.pkl
+*.pickle
+
+# Editor and operating system artifacts
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Additional backup files
+*.auth-backup
+*.orig
