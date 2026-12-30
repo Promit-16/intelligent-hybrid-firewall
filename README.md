@@ -26,6 +26,9 @@ The local launcher defaults to monitor/dry-run, binds services to the local mach
 ### Administrator Authentication
 ![Administrator Login](docs/screenshots/login.png)
 
+### Admin-Approved Registration
+![Administrator Registration](docs/screenshots/registration.png)
+
 ### Firewall Control Center
 ![Firewall Overview](docs/screenshots/overview.png)
 
