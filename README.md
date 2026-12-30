@@ -21,6 +21,32 @@ The local launcher defaults to monitor/dry-run, binds services to the local mach
 - Persistent SQLite notification history, read/unread state, authenticated server-sent events (SSE) and Windows desktop notifications.
 - Heuristic alert prioritization and a single-click local launcher.
 
+## Dashboard Gallery
+
+### Administrator Authentication
+![Administrator Login](docs/screenshots/login.png)
+
+### Firewall Control Center
+![Firewall Overview](docs/screenshots/overview.png)
+
+### Network Statistics
+![Dashboard Statistics](docs/screenshots/overview%20stats.png)
+
+### Live Network Traffic
+![Live Traffic](docs/screenshots/live%20traffic.png)
+
+### Threat Detection
+![Threat Detection](docs/screenshots/threat%20detection.png)
+
+### Machine Learning Analytics
+![ML Analytics](docs/screenshots/ml-analytics.png)
+
+![Detailed ML Analytics](docs/screenshots/ml-analytics%202.png)
+
+### Real-Time Threat Notifications
+![Notifications - Synthetic Demonstration](docs/screenshots/notifications.png)
+
+
 ## Architecture
 
 ```mermaid
